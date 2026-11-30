@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code local settings
+.vscode/
+
+# Hydrological data
+data/raw/
+data/processed/
+
+# Generated model outputs
+results/
