@@ -6,9 +6,6 @@ import pandas as pd
 
 from flow_statistics import flow_statistics
 
-
-
-
 def load_observed_flow(station_id):
     """Load observed daily discharge for a gauging station."""
 
@@ -77,7 +74,6 @@ if __name__ == "__main__":
 
         print(f"\n{station} (m³/s, except CV and skewness)")
         print(stats.round(3))
-        
 
     # Define calendar months
     months = [
@@ -165,8 +161,6 @@ if __name__ == "__main__":
     )
 
     print("\nSeasonal Q95 figure saved successfully.")
-
-
 
     # Seasonal distribution of daily river flows
     fig2, axes2 = plt.subplots(
@@ -265,9 +259,5 @@ if __name__ == "__main__":
     )
 
     print("\nSeasonal flow distribution figure saved successfully.")
-
-
-
-
 
     plt.show()
